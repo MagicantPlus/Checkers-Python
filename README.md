@@ -1,6 +1,6 @@
 # Checkers-Python
 
 Checkers game implemented in Python. Play against a smart computer in either a console-driven menu or in a GUI-driven menu.
-Made for a University project.
+The computer selects its moves based on a Minimax algorithm with alpha-beta pruning and you can select its depth.
 
 Enjoy!
